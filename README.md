@@ -1,4 +1,4 @@
-# Daily Dungeon über SSH
+# dungeon.b65.ch über SSH
 
 Ein Terminal-RPG, das man per `ssh` spielt. Eigener, gehärteter SSH-Server in Go (kein sshd, keine Shell).
 Erstes Spiel: **Daily Dungeon**, ein Dungeon pro Tag, ein Versuch pro SSH-Schlüssel, Permadeath, Rangliste, Grabsteine mit Botschaft.

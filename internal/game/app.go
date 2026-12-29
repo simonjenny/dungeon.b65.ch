@@ -253,7 +253,7 @@ func (a *App) View() tea.View {
 		v = tea.NewView(a.body() + a.banner())
 	}
 	v.AltScreen = true
-	v.WindowTitle = "Dungeon"
+	v.WindowTitle = "dungeon.b65.ch"
 	return v
 }
 

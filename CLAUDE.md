@@ -1,4 +1,4 @@
-# Daily Dungeon
+# dungeon.b65.ch
 
 Terminal-RPG über öffentliches SSH. Überblick und Paketliste: `README.md`. Threat Model: `docs/SECURITY.md`. Betrieb: `docs/DEPLOY.md`.
 
