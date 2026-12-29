@@ -6,8 +6,8 @@ name: dungeon
 services:
   dungeon:
     # Fertiges Image aus GitHub Actions (öffentlich); der Server baut nichts selbst.
-    # Feste Version statt latest: DUNGEON_IMAGE=ghcr.io/simonjenny/dungeon.b65.ch:sha-abc1234
-    image: ${DUNGEON_IMAGE:-ghcr.io/simonjenny/dungeon.b65.ch:latest}
+    # Feste Version statt latest: DUNGEON_IMAGE=ghcr.io/simonjenny/daily-dungeon:sha-abc1234
+    image: ${DUNGEON_IMAGE:-ghcr.io/simonjenny/daily-dungeon:latest}
     pull_policy: always
     restart: unless-stopped
 

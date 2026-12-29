@@ -14,7 +14,7 @@ Es gibt keinen System-sshd für Spieler, keine Shell und keinen ForceCommand.
 Der Seed-Salt macht die Tagesdungeons unvorhersagbar. Er ist Pflicht, hat keinen Default und wird nie geloggt.
 
 ```sh
-echo "DUNGEON_SEED_SALT=$(docker run --rm ghcr.io/simonjenny/dungeon.b65.ch:latest --gen-salt)" > .env
+echo "DUNGEON_SEED_SALT=$(docker run --rm ghcr.io/simonjenny/daily-dungeon:latest --gen-salt)" > .env
 chmod 600 .env
 ```
 
@@ -25,11 +25,11 @@ Auch das Volume sichern, sonst warnen SSH-Clients nach einem Neuaufbau vor einem
 
 ## 3. Start
 
-Das Image baut GitHub Actions (`.github/workflows/image.yml`) und veröffentlicht es als `ghcr.io/simonjenny/dungeon.b65.ch`
+Das Image baut GitHub Actions (`.github/workflows/image.yml`) und veröffentlicht es als `ghcr.io/simonjenny/daily-dungeon`
 (`latest`, `sha-<commit>`, bei Tag `v1.2.3` auch `1.2.3`; amd64 + arm64, mit SBOM und Provenance).
 Der Server zieht es nur: `docker compose pull && docker compose up -d`. Auf dem Server liegen nur zwei Dateien: `compose.yml` und `.env`.
 
-**Einmalig:** GitHub → Profil → Packages → `dungeon.b65.ch` → Package settings → Change visibility → **Public**
+**Einmalig:** GitHub → Profil → Packages → `daily-dungeon` → Package settings → Change visibility → **Public**
 (neue Pakete sind zuerst privat; die Umstellung geht nur im Web).
 
 ```sh

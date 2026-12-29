@@ -1,4 +1,4 @@
-# Baut das Image auf GitHub und veröffentlicht es als ghcr.io/simonjenny/dungeon.b65.ch.
+# Baut das Image auf GitHub und veröffentlicht es als ghcr.io/simonjenny/daily-dungeon.
 # Der Prod-Server baut nichts, er zieht nur das fertige Image.
 name: image
 
@@ -14,7 +14,7 @@ permissions:
   contents: read
 
 env:
-  IMAGE: ghcr.io/simonjenny/dungeon.b65.ch
+  IMAGE: ghcr.io/simonjenny/daily-dungeon
 
 jobs:
   test:
